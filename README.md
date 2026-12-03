@@ -27,7 +27,7 @@ The closest analog I could think of for Ladder Logic would be to translate each 
 
 ## Licensing
 
-While currently licensed under MIT, this project is meant to serve as a conceptual starting point for anyone else to run away with. I don't expect any company to even think of touching this base version and expect to be forced to provide source for their implementation of these concepts if they lean a little too much on my design, which I don't expect to ever be picked up.
+While currently licensed under GPL-V3, this project is meant to serve as a conceptual starting point for anyone else to run away with. I don't expect any company to even think of touching this base version and expect to be forced to provide source for their implementation of these concepts if they lean a little too much on my design, which I don't expect to ever be picked up.
 However, all I do ask is a bit of recognition from fellow automation engineers who appreciate the ability that version control provides to this realm that, in my opinion, could truly benefit from it.
 
 I'm not talking monetary, as once this concept is mostly done, it's not going to change unless I add additional thoughts to protocol mappings. I just want you to think of me for coming up with this nonsense that I don't think anyone else has bothered to try designing.
