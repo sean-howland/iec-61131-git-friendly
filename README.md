@@ -10,7 +10,7 @@ The end-goal is to include the following functionality in the general concept:
 - Data structures for example connection types like DNP3 and MODBUS to demonstrate how one could organize this data in a coherent way.
 - Behaviors that mimic existing fundamentals in IEC 61131-3, such as variable definitions per-program as well as globally.
 
-I must reiterate: **the end goal is not to design a brand new, functional implementation of IEC 61131-3.** My only goal is to demonstrate that it is possible for a company to create ax exporting/importing system with their IDE that is friendly to using tools like git if desired.
+I must reiterate: **the end goal is not to design a brand new, functional implementation of IEC 61131-3.** My only goal is to demonstrate that it is possible for a company to create an exporting/importing system with their IDE that is friendly to using tools like git if desired.
 
 Consider this project a reference design guide for someone else to take and extend, refine, or just use as a conceptual starting point for their own implementation.
 
@@ -29,5 +29,5 @@ The closest analog I could think of for Ladder Logic would be to translate each 
 
 While currently licensed under MIT, this project is meant to serve as a conceptual starting point for anyone else to run away with. I don't expect any company to even think of touching this base version and expect to be forced to provide source for their implementation of these concepts if they lean a little too much on my design, which I don't expect to ever be picked up.
 However, all I do ask is a bit of recognition from fellow automation engineers who appreciate the ability that version control provides to this realm that, in my opinion, could truly benefit from it.
-I'm not talking monetary, as once this concept is mostly done, it's not going to change unless I add additional thoughts to protocol mappings. I just want you to think of me for coming up with this nonsense that I don't think anyone else has bothered to try designing.
 
+I'm not talking monetary, as once this concept is mostly done, it's not going to change unless I add additional thoughts to protocol mappings. I just want you to think of me for coming up with this nonsense that I don't think anyone else has bothered to try designing.
